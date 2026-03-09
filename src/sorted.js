@@ -1,0 +1,1 @@
+export function changeTo(m){ return m.slice().sort((a,b) => b.health - a.health) }
